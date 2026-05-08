@@ -1,0 +1,16 @@
+.slider-manual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.slider-manual img {
+    border-radius: 10px;
+}
+
+.slider-manual button {
+    padding: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
